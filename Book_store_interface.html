@@ -1,1 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BookNest - Online Book Store</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
 
+body { background: #fff7ed; }
+
+header {
+  background: linear-gradient(90deg, #7c3aed, #db2777, #f97316);
+  color: white;
+  padding: 16px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 { font-size: 28px; }
+header nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+header nav a:hover { color: #ffe4e6; }
+
+.hero { text-align: center; padding: 45px 20px; background: linear-gradient(180deg, #ede9fe, #fce7f3, #ffedd5); }
+.hero h2 { color: #4c1d95; font-size: 32px; }
+.hero p { color: #9d174d; margin-top: 8px; }
+.hero input {
+  padding: 12px; width: 60%; margin-top: 18px;
+  border-radius: 25px; border: 2px solid #c4b5fd; outline: none; font-size: 15px;
+}
+
+.filter { text-align: center; padding: 20px; }
+.filter a {
+  text-decoration: none; padding: 9px 20px; margin: 5px;
+  color: white; border-radius: 20px; display: inline-block; font-weight: bold;
+}
+.filter a:nth-child(1) { background: #7c3aed; }
+.filter a:nth-child(2) { background: #db2777; }
+.filter a:nth-child(3) { background: #059669; }
+.filter a:nth-child(4) { background: #ea580c; }
+.filter a:nth-child(5) { background: #2563eb; }
+
+.section-title { text-align: center; color: #7c3aed; margin-top: 20px; font-size: 26px; }
+
+.book-container {
+  display: flex; flex-wrap: wrap;
+  justify-content: center; gap: 22px; padding: 20px;
+}
+.card {
+  width: 225px; border-radius: 16px;
+  padding: 15px; text-align: center; background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  border-top: 6px solid #7c3aed;
+  transition: 0.3s;
+}
+.card:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+
+.card:nth-child(1) { border-top-color: #7c3aed; }
+.card:nth-child(2) { border-top-color: #db2777; }
+.card:nth-child(3) { border-top-color: #059669; }
+.card:nth-child(4) { border-top-color: #ea580c; }
+.card:nth-child(5) { border-top-color: #2563eb; }
+.card:nth-child(6) { border-top-color: #eab308; }
+
+.card.motivational { background: #fffbeb; border: 2px solid #fbbf24; }
+
+.cover { font-size: 60px; padding: 20px; border-radius: 12px; }
+.card:nth-child(1) .cover { background: #ede9fe; }
+.card:nth-child(2) .cover { background: #fce7f3; }
+.card:nth-child(3) .cover { background: #d1fae5; }
+.card:nth-child(4) .cover { background: #ffedd5; }
+.card:nth-child(5) .cover { background: #dbeafe; }
+.card:nth-child(6) .cover { background: #fef9c3; }
+
+.card h3 { margin: 10px 0 5px; color: #1e1b4b; }
+.card p { color: #6b7280; }
+.price { color: #db2777; font-weight: bold; font-size: 18px; margin: 8px 0; }
+.card button {
+  background: linear-gradient(90deg, #7c3aed, #db2777);
+  color: white; border: none;
+  padding: 9px 18px; border-radius: 20px; cursor: pointer; font-weight: bold;
+}
+.card button:hover { background: linear-gradient(90deg, #db2777, #f97316); }
+
+.about { text-align: center; padding: 30px; background: #ede9fe; }
+.about h2 { color: #4c1d95; }
+.about p { color: #6d28d9; margin-top: 8px; }
+footer { background: linear-gradient(90deg, #4c1d95, #9d174d); color: white; text-align: center; padding: 16px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📚 BookNest</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#books">Books</a>
+    <a href="#about">About</a>
+    <a href="#">Cart</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Find Your Next Favourite Book</h2>
+  <p>Best sellers, novels, comics & study books at student-friendly prices.</p>
+  <input type="text" placeholder="Search books by title...">
+</section>
+
+<section class="filter">
+  <a href="#">All</a>
+  <a href="#">Novels</a>
+  <a href="#">Study</a>
+  <a href="#">Comics</a>
+</section>
+
+<main id="books" class="book-container">
+
+  <div class="card">
+    <div class="cover">📖</div>
+    <h3>The Alchemist</h3>
+    <p>Paulo Coelho</p>
+    <p class="price">₹299</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <div class="cover">📖</div>
+    <h3>Wings of Fire</h3>
+    <p>A.P.J. Abdul Kalam</p>
+    <p class="price">₹249</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <div class="cover">📘</div>
+    <h3>Python Programming</h3>
+    <p>For Beginners</p>
+    <p class="price">₹399</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <div class="cover">📘</div>
+    <h3>C Programming</h3>
+    <p>Let Us C</p>
+    <p class="price">₹349</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <div class="cover">💥</div>
+    <h3>Avengers Comic</h3>
+    <p>Marvel</p>
+    <p class="price">₹199</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <div class="cover">📖</div>
+    <h3>Harry Potter</h3>
+    <p>J.K. Rowling</p>
+    <p class="price">₹499</p>
+    <button>Add to Cart</button>
+  </div>
+
+</main>
+
+<section id="about" class="about">
+  <h2>About BookNest</h2>
+  <p>BookNest is a simple online bookstore made for students. You can view books by category, price and author.</p>
+</section>
+
+<footer>
+  <p>Made by Bhogi Bhavana | B.Tech 1st Year | Mini Project - Web Development</p>
+</footer>
+
+</body>
+</html>
